@@ -1,0 +1,42 @@
+C:\Users\hugov\OneDrive\Ambiente de Trabalho\TrabalhoGrupo\TrabalhoGrupo\bin\Debug\net8.0\TrabalhoGrupo.exe
+C:\Users\hugov\OneDrive\Ambiente de Trabalho\TrabalhoGrupo\TrabalhoGrupo\bin\Debug\net8.0\TrabalhoGrupo.deps.json
+C:\Users\hugov\OneDrive\Ambiente de Trabalho\TrabalhoGrupo\TrabalhoGrupo\bin\Debug\net8.0\TrabalhoGrupo.runtimeconfig.json
+C:\Users\hugov\OneDrive\Ambiente de Trabalho\TrabalhoGrupo\TrabalhoGrupo\bin\Debug\net8.0\TrabalhoGrupo.dll
+C:\Users\hugov\OneDrive\Ambiente de Trabalho\TrabalhoGrupo\TrabalhoGrupo\bin\Debug\net8.0\TrabalhoGrupo.pdb
+C:\Users\hugov\OneDrive\Ambiente de Trabalho\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\TrabalhoGrupo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hugov\OneDrive\Ambiente de Trabalho\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\TrabalhoGrupo.AssemblyInfoInputs.cache
+C:\Users\hugov\OneDrive\Ambiente de Trabalho\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\TrabalhoGrupo.AssemblyInfo.cs
+C:\Users\hugov\OneDrive\Ambiente de Trabalho\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\TrabalhoGrupo.csproj.CoreCompileInputs.cache
+C:\Users\hugov\OneDrive\Ambiente de Trabalho\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\TrabalhoGrupo.dll
+C:\Users\hugov\OneDrive\Ambiente de Trabalho\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\refint\TrabalhoGrupo.dll
+C:\Users\hugov\OneDrive\Ambiente de Trabalho\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\TrabalhoGrupo.pdb
+C:\Users\hugov\OneDrive\Ambiente de Trabalho\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\TrabalhoGrupo.genruntimeconfig.cache
+C:\Users\hugov\OneDrive\Ambiente de Trabalho\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\ref\TrabalhoGrupo.dll
+C:\Users\hugov\Desktop\Uni\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\bin\Debug\net8.0\TrabalhoGrupo.exe
+C:\Users\hugov\Desktop\Uni\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\bin\Debug\net8.0\TrabalhoGrupo.deps.json
+C:\Users\hugov\Desktop\Uni\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\bin\Debug\net8.0\TrabalhoGrupo.runtimeconfig.json
+C:\Users\hugov\Desktop\Uni\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\bin\Debug\net8.0\TrabalhoGrupo.dll
+C:\Users\hugov\Desktop\Uni\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\bin\Debug\net8.0\TrabalhoGrupo.pdb
+C:\Users\hugov\Desktop\Uni\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\TrabalhoGrupo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hugov\Desktop\Uni\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\TrabalhoGrupo.AssemblyInfoInputs.cache
+C:\Users\hugov\Desktop\Uni\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\TrabalhoGrupo.AssemblyInfo.cs
+C:\Users\hugov\Desktop\Uni\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\TrabalhoGrupo.csproj.CoreCompileInputs.cache
+C:\Users\hugov\Desktop\Uni\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\TrabalhoGrupo.dll
+C:\Users\hugov\Desktop\Uni\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\refint\TrabalhoGrupo.dll
+C:\Users\hugov\Desktop\Uni\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\TrabalhoGrupo.pdb
+C:\Users\hugov\Desktop\Uni\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\TrabalhoGrupo.genruntimeconfig.cache
+C:\Users\hugov\Desktop\Uni\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\ref\TrabalhoGrupo.dll
+C:\Users\hugov\Desktop\Uni\1ºAno 1ºSemestre\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\bin\Debug\net8.0\TrabalhoGrupo.exe
+C:\Users\hugov\Desktop\Uni\1ºAno 1ºSemestre\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\bin\Debug\net8.0\TrabalhoGrupo.deps.json
+C:\Users\hugov\Desktop\Uni\1ºAno 1ºSemestre\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\bin\Debug\net8.0\TrabalhoGrupo.runtimeconfig.json
+C:\Users\hugov\Desktop\Uni\1ºAno 1ºSemestre\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\bin\Debug\net8.0\TrabalhoGrupo.dll
+C:\Users\hugov\Desktop\Uni\1ºAno 1ºSemestre\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\bin\Debug\net8.0\TrabalhoGrupo.pdb
+C:\Users\hugov\Desktop\Uni\1ºAno 1ºSemestre\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\TrabalhoGrupo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hugov\Desktop\Uni\1ºAno 1ºSemestre\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\TrabalhoGrupo.AssemblyInfoInputs.cache
+C:\Users\hugov\Desktop\Uni\1ºAno 1ºSemestre\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\TrabalhoGrupo.AssemblyInfo.cs
+C:\Users\hugov\Desktop\Uni\1ºAno 1ºSemestre\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\TrabalhoGrupo.csproj.CoreCompileInputs.cache
+C:\Users\hugov\Desktop\Uni\1ºAno 1ºSemestre\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\TrabalhoGrupo.dll
+C:\Users\hugov\Desktop\Uni\1ºAno 1ºSemestre\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\refint\TrabalhoGrupo.dll
+C:\Users\hugov\Desktop\Uni\1ºAno 1ºSemestre\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\TrabalhoGrupo.pdb
+C:\Users\hugov\Desktop\Uni\1ºAno 1ºSemestre\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\TrabalhoGrupo.genruntimeconfig.cache
+C:\Users\hugov\Desktop\Uni\1ºAno 1ºSemestre\LinguagensProgramação\TrabalhoGrupo\TrabalhoGrupo\obj\Debug\net8.0\ref\TrabalhoGrupo.dll
